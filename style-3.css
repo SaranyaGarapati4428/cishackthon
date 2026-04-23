@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.CRITICAL {
+    background-color: red;
+    color: white;
+}
+
+.WARNING {
+    background-color: orange;
+}
+
+.OK {
+    background-color: lightgreen;
+}
